@@ -1,0 +1,18 @@
+# 1주차 스프린트(계획)
+- 7월 11일(10일 전까지)
+
+## 페이지 우선 순위
+
+1. TVING
+2. ONBOARDING
+3. OTHER LOGIN
+4. REGIST
+5. FIND ID
+6. FIND PASSWORD
+7. POLULAR_검색내역없음 (모달)
+
+_**8. LOGOUT_MODAL → PROFILE MODAL**_
+
+9. PROFILES
+10. PROFLIES FOR EDIT
+11. POPUP
