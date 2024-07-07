@@ -20,8 +20,8 @@ Welcome to the 7ㅏ보자7ㅏ보자7조 wiki! 👋🏻
 
 |일|월|화|수|목|금|토|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-||||||[5](https://github.com/FES10-7-2/vanilla-project/wiki/7%EC%9B%94-5%EC%9D%BC-scrum)|6|
-|[7](https://github.com/FES10-7-2/vanilla-project/wiki/7%EC%9B%94-7%EC%9D%BC)|8|9|10|11|12|13|
+||||||[5](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/5th)|6|
+|[7](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/7th)|8|9|10|11|12|13|
 |14|15|16|17|18|19||
 
 기간 : 24년 7월 5일 ~ 24년 7월 19일
