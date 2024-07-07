@@ -1,7 +1,7 @@
 ## [HOME](https://github.com/FRONTENDSCHOOL10/gogo7/wiki)
 
 ## Rules
-- [git commit 컨벤션](https://github.com/FES10-7-2/vanilla-project/wiki/git-commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [git commit 컨벤션](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/git-commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## History
 <details>
