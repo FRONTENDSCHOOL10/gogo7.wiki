@@ -7,7 +7,7 @@
 <details>
   <summary>Daily Scrum</summary>
     <div markdown="1">
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FES10-7-2/vanilla-project/wiki/7%EC%9B%94-5%EC%9D%BC-scrum">7/4</a>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/5th">7/5</a>
     </div>
 </details>
 <details>
