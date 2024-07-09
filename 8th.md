@@ -1,4 +1,4 @@
-# 🎰 Daily Scrum (7월 7일)
+# 🎰 Daily Scrum (7월 8일)
 
 ---
 
@@ -34,7 +34,6 @@
 
 ### 곽승헌
 > - ONBOARDING scroll_section_2(스와이퍼) 마무리
-> - 회원가입 페이지기 구현
 
 ### 김승수
 > - FOOTER 및 ONBOARDING message_title 마무리
@@ -42,11 +41,10 @@
 
 ### 김지윤
 > - HEADER 및 ONBOARDING scroll_section_0 마무리
-> - main 페이지 bottom 구현
+> - 포켓베이스에 아이콘 이미지 생성
 
 ### 최다경
 > - ONBOARDING scroll_section_1(스와이퍼) 마무리
-> - 로그인 페이지 구현
 
 <br><br>
 
