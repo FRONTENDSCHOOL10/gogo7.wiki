@@ -9,6 +9,18 @@
     <div markdown="1">
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/5th">7/5</a>
     </div>
+    <div markdown="2">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/7th">7/7</a>
+    </div>
+    <div markdown="3">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/8th">7/8</a>
+    </div>
+    <div markdown="4">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/9th">7/9</a>
+    </div>
+    <div markdown="5">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/10th">7/10</a>
+    </div>
 </details>
 <details>
   <summary>Weekly Sprint</summary>
