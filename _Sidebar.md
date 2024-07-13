@@ -2,6 +2,7 @@
 
 ## Rules
 - [git commit 컨벤션](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/git-commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [git flow branch](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/Git-Flow-Branch)
 
 ## History
 <details>
