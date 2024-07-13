@@ -27,6 +27,6 @@
 <details>
   <summary>Weekly Sprint</summary>
     <div markdown="1">
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Week 1
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/WEEK-1">Week 1</a>
     </div>
 </details>
