@@ -30,8 +30,6 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/15th">7/15</a>
     </div>
 
-https://github.com/FRONTENDSCHOOL10/gogo7/wiki/15th
-
 </details>
 <details>
   <summary>Weekly Sprint</summary>
