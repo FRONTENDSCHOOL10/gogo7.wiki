@@ -26,7 +26,7 @@ Welcome to the 7ㅏ보자7ㅏ보자7조 wiki! 👋🏻
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 ||||||[5](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/5th)|6|
 |[7](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/7th)|[8](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/8th)|[9](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/9th)|[10](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/10th)|11|12|[13](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/13th)|
-|14|15|16|17|18|19||
+|14|[15](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/15th)|16|17|18|19||
 
 기간 : 24년 7월 5일 ~ 24년 7월 19일
 
