@@ -26,7 +26,11 @@
     <div markdown="5">
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/13th">7/13</a>
     </div>
+    <div markdown="6">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/15th">7/15</a>
+    </div>
 
+https://github.com/FRONTENDSCHOOL10/gogo7/wiki/15th
 
 </details>
 <details>
