@@ -35,3 +35,6 @@ Welcome to the 7ㅏ보자7ㅏ보자7조 wiki! 👋🏻
 ## 🔔 Weekly Sprint Retrospective
 * [Week 1](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/WEEK-1)
 * Week 2
+
+## ✅ Feedback
+최종 피드백
