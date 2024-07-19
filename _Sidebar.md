@@ -49,3 +49,6 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/FRONTENDSCHOOL10/gogo7/wiki/WEEK-1">Week 1</a>
     </div>
 </details>
+
+## Feedback
+[최종 피드백](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/Final-Feedback)
