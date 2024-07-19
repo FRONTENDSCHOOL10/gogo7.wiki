@@ -37,4 +37,4 @@ Welcome to the 7ㅏ보자7ㅏ보자7조 wiki! 👋🏻
 * Week 2
 
 ## ✅ Feedback
-최종 피드백
+[최종 피드백](https://github.com/FRONTENDSCHOOL10/gogo7/wiki/Final-Feedback)
